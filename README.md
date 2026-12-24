@@ -50,12 +50,12 @@ Key fields include:
 ## Dashboard 1 – Workforce Overview
 Provides an overview of workforce composition and department-wise attrition.
 
-![Workforce Overview](Dashboard/workforce_overview.png)
+![Workforce Overview](Dashboard/Workforce overview.png)
 
 ## Dashboard 2 – Early Attrition Analysis
 Investigates employee exits across tenure categories and departments, highlighting early-tenure attrition patterns and potential areas for HR intervention.
 
-![Early Attrition Analysis](Dashboard/early_attrition.png)
+![Early Attrition Analysis](Dashboard/Early attrition.png)
 
 ## Key Findings
 - Overall employee exit rate is 17.6%.
